@@ -1,12 +1,579 @@
 {
   "ok": true,
   "sourceUrl": "https://geota.co.kr/gersang/satongpaldal?serverId=2",
-  "collectedAt": "2026-12-17T15:39:50.189Z",
-  "collectedCount": 60,
-  "storedCount": 340,
+  "collectedAt": "2026-12-18T15:34:16.363Z",
+  "collectedCount": 63,
+  "storedCount": 122,
   "maxItemsPerRun": 300,
   "keepHours": 24,
   "items": [
+    {
+      "id": "1c147d5f4da259be81b7dc08",
+      "nickname": "파마부캐1",
+      "content": "5북두증장 팜",
+      "displayTime": "방금 전",
+      "sourceRank": 23,
+      "firstSeenAt": "2026-12-17T15:39:50.189Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "0b5bf609cf3eb8a26eaa85fd",
+      "nickname": "깡철비",
+      "content": "팜) 각증장반 제조서10 / 옥황복희셋 94",
+      "displayTime": "방금 전",
+      "sourceRank": 1,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "af285b54ae0bfd48514a000a",
+      "nickname": "키다리형",
+      "content": "[삼]봉돌 개당 1.15에 12개 사봅니다 ㅅㅅ",
+      "displayTime": "방금 전",
+      "sourceRank": 2,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "116db7576e8fd1a46f3021ec",
+      "nickname": "귀파개",
+      "content": "고도뿔 10억삽니다",
+      "displayTime": "방금 전",
+      "sourceRank": 3,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "d358a060241e86a86df5753b",
+      "nickname": "숨쉬지마",
+      "content": "흑련의침 삽니다 ㅅㅅ",
+      "displayTime": "방금 전",
+      "sourceRank": 4,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "e6bc36f0786859369f8fc764",
+      "nickname": "김무셋",
+      "content": "일개양변각증장,뇌사신ㅍㅍㅍ",
+      "displayTime": "방금 전",
+      "sourceRank": 5,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "202c468bebb527c9779421de",
+      "nickname": "아델울프",
+      "content": "부동부 삽니다 가격귓주세요",
+      "displayTime": "방금 전",
+      "sourceRank": 6,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "f3421c376716e24432462e9d",
+      "nickname": "칠흑야",
+      "content": "깃털 염주 ㅅㅅㅅㅅㅅㅅㅅ",
+      "displayTime": "방금 전",
+      "sourceRank": 7,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "670cb4acda9bb4d9c7f5b721",
+      "nickname": "루나리스",
+      "content": "삼] 풀백250 기마무사, 쿠르카전사 삼니다",
+      "displayTime": "방금 전",
+      "sourceRank": 8,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "48d4da80cc0df03508cdc2f5",
+      "nickname": "乙",
+      "content": "강천검 120 삽니다",
+      "displayTime": "방금 전",
+      "sourceRank": 9,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "3cfad3d4552f443c532889fe",
+      "nickname": "초밥걸",
+      "content": "200 풀백모험가/쿠르카전사 ㅍㅍ",
+      "displayTime": "방금 전",
+      "sourceRank": 10,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "4e4104fd3db422f165bef067",
+      "nickname": "반격기",
+      "content": "ㅍ속3각천비15/증갑투100/낙수12/도깨비10",
+      "displayTime": "방금 전",
+      "sourceRank": 11,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "826bd79c327c295bcb78240c",
+      "nickname": "비속어",
+      "content": "선기화 1.7ㅅㅅ",
+      "displayTime": "방금 전",
+      "sourceRank": 12,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "99067486924c9e7a786a3740",
+      "nickname": "쿠크마니",
+      "content": "북두변지국 구해요~~~~~~~~~~~~~~~~~~",
+      "displayTime": "방금 전",
+      "sourceRank": 13,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "74d3e9306a3511d32df83bcf",
+      "nickname": "로벨리아",
+      "content": "일석이조 5일짜리 삽니다",
+      "displayTime": "방금 전",
+      "sourceRank": 14,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "a2f9187f13624ba15712bdcf",
+      "nickname": "옥의남자",
+      "content": "삼]각천비207/풀천라7/바반쌍7",
+      "displayTime": "방금 전",
+      "sourceRank": 15,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "23b6f770a0a23a94f7073fd6",
+      "nickname": "조녀상재임",
+      "content": "깃털 7 ㅍㅍㅍㅍ",
+      "displayTime": "방금 전",
+      "sourceRank": 16,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "f8f5f46ab2a1253a31a39ac9",
+      "nickname": "초밥걸",
+      "content": "200 풀백 모험가/쿠르카전사 ㅍ",
+      "displayTime": "방금 전",
+      "sourceRank": 17,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "bdaaacb6a865dd671ca73384",
+      "nickname": "살중이",
+      "content": "천라반지 깹불 팝니다",
+      "displayTime": "방금 전",
+      "sourceRank": 18,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "107757b0832cb046f6997f01",
+      "nickname": "귀파개",
+      "content": "고도뿔 10억 삼ㅅㅅㅅ",
+      "displayTime": "방금 전",
+      "sourceRank": 19,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "9c4044174932010a969df406",
+      "nickname": "시칼친구",
+      "content": "증장갑투 삽니다 85 ㅅㅅㅅ",
+      "displayTime": "방금 전",
+      "sourceRank": 20,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "a5e0403157d596fe03702f1e",
+      "nickname": "상제한다",
+      "content": "만렙 음양사 0.9 팝니다.",
+      "displayTime": "방금 전",
+      "sourceRank": 21,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "b0cc25f073e0f3326cb51670",
+      "nickname": "루나리스",
+      "content": "삼]풀백250 기마무사, 쿠르카전사 삽니다.",
+      "displayTime": "방금 전",
+      "sourceRank": 22,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "eb6c5be0ccc00ecfc77135bb",
+      "nickname": "사임당",
+      "content": "개인상단 만들어주실분 수수료 드림",
+      "displayTime": "방금 전",
+      "sourceRank": 24,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "1a6163795bccb97766d7e342",
+      "nickname": "쿠크마니",
+      "content": "북두변지국 삽니다",
+      "displayTime": "방금 전",
+      "sourceRank": 25,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "9d4f3b659f734da1714f59a6",
+      "nickname": "따구.",
+      "content": "팜] 탐기 31 ㅍㅍㅍㅍ",
+      "displayTime": "방금 전",
+      "sourceRank": 26,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "2b0eb80f29b3d90968bdcced",
+      "nickname": "노마컴",
+      "content": "삼] 고급도철의뿔 10 ㅅㅅ",
+      "displayTime": "방금 전",
+      "sourceRank": 27,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "622de4c7025b37f6609c062b",
+      "nickname": "정승준",
+      "content": "5북두 풀 군다리반쌍 470팜ㅍㅍㅍ",
+      "displayTime": "방금 전",
+      "sourceRank": 28,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "580014e642546f9913fd8c1b",
+      "nickname": "주작투귀",
+      "content": "심연깃털 개당6.5 7개 삽니다",
+      "displayTime": "방금 전",
+      "sourceRank": 29,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "7337f5563859c3f533fc8832",
+      "nickname": "김갑주",
+      "content": "팜]귀서셋10 삼]종리권26",
+      "displayTime": "방금 전",
+      "sourceRank": 30,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "a978ce2bd69fd795fb98791c",
+      "nickname": "에르고",
+      "content": "청룡부 10.5 ㅅㅅ",
+      "displayTime": "방금 전",
+      "sourceRank": 31,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "7b7d94c1c8c6e2ba9bb8fb17",
+      "nickname": "같은곳에서",
+      "content": "안녕하세요 복귀유저입니다.도움주실분구함",
+      "displayTime": "방금 전",
+      "sourceRank": 32,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "916bdd243703181b37d5bac4",
+      "nickname": "카리나유나",
+      "content": "팜] 만렙백웅 팔아요 ㅍㅍㅍㅍㅍㅍㅍㅍㅍㅍ",
+      "displayTime": "방금 전",
+      "sourceRank": 33,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "5a64cbd4d18ee69b848b1c17",
+      "nickname": "백진연",
+      "content": "고명월 108 ㅍㅍㅍㅍㅍㅍㅍㅍㅍㅍㅍㅍㅍ",
+      "displayTime": "방금 전",
+      "sourceRank": 34,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "c013885d4734c8dbfc3f4cd8",
+      "nickname": "뽀곰",
+      "content": "고명월 팝니다",
+      "displayTime": "방금 전",
+      "sourceRank": 35,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "c28eb99117b99dba27663c6d",
+      "nickname": "키다리형",
+      "content": "[삼]봉인의돌 개당 1.15에 12개 삽니다 ㅅ",
+      "displayTime": "방금 전",
+      "sourceRank": 36,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "bd059f672f44dacdf11ca974",
+      "nickname": "영종대교",
+      "content": "진각명왕궁 각명궁+100 구매합니다",
+      "displayTime": "방금 전",
+      "sourceRank": 37,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "6bc1ee151a11ca09d9144221",
+      "nickname": "베네리카",
+      "content": "250염력 1에 삽니다",
+      "displayTime": "방금 전",
+      "sourceRank": 38,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "acdce6acb50818ac4cf5aaea",
+      "nickname": "바락클라",
+      "content": "ㅍㅍㅍ종리권 팝니다",
+      "displayTime": "방금 전",
+      "sourceRank": 39,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "f1faac3a55454a84d81bfb0f",
+      "nickname": "김신발냄새",
+      "content": "탐기 30억에 삼",
+      "displayTime": "방금 전",
+      "sourceRank": 40,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "64273d397d499eeaff22addc",
+      "nickname": "번검",
+      "content": "고급도올의송곳니10 꿀벌구해봄니다",
+      "displayTime": "방금 전",
+      "sourceRank": 41,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "6992e282e90757256843ecb7",
+      "nickname": "달빛이빛나",
+      "content": "삼) 브라흐마 권능 2.7 1개 ㅅㅅㅅㅅ!",
+      "displayTime": "방금 전",
+      "sourceRank": 42,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "f5dce992484a751e5e8e82ff",
+      "nickname": "료이치오",
+      "content": "삼]250수인 14 ㅅㅅㅅㅅㅅㅅㅅㅅ",
+      "displayTime": "방금 전",
+      "sourceRank": 43,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "c62064200643956358f56d80",
+      "nickname": "쿠크마니",
+      "content": "북두변지국 구해요~~~~~~~~~~~~~~~~~~~~~~~",
+      "displayTime": "방금 전",
+      "sourceRank": 44,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "a86d9b90424a6ca323f3e39f",
+      "nickname": "흭",
+      "content": "영겁의정수 1.3 삽니다",
+      "displayTime": "방금 전",
+      "sourceRank": 45,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "b07f988c110dd87a1ad27f82",
+      "nickname": "깡철비",
+      "content": "팜) 각증장반 제조서10 / 옥황복희셋 95",
+      "displayTime": "방금 전",
+      "sourceRank": 46,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "a41eb6ab6ddc53c0bcc5bfff",
+      "nickname": "비수",
+      "content": "각지국반지제조서 팜",
+      "displayTime": "방금 전",
+      "sourceRank": 47,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "b68ac30824b2e04391805607",
+      "nickname": "시쟉",
+      "content": "군다리반지짝90 ㅍ",
+      "displayTime": "방금 전",
+      "sourceRank": 48,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "c527320f084df6671bd0c71d",
+      "nickname": "칼스",
+      "content": "상아 / 명왕월 ㅍㅍㅍ 귓주세요",
+      "displayTime": "방금 전",
+      "sourceRank": 49,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "79204861c58b2ab3f03cceda",
+      "nickname": "ever군단",
+      "content": "봉서 3장 삽니다",
+      "displayTime": "방금 전",
+      "sourceRank": 50,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "b4623bcfd714f882d1879ef2",
+      "nickname": "궁중후덕죽",
+      "content": "환인 천라요대 팝니다",
+      "displayTime": "방금 전",
+      "sourceRank": 51,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "f7852f0d95454c5b4a645a84",
+      "nickname": "루나리스",
+      "content": "삼] 풀백250 기마무사 삽니다.",
+      "displayTime": "방금 전",
+      "sourceRank": 52,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "288d4e84f54976af44e2a970",
+      "nickname": "기병",
+      "content": "삼]탐기30 북방100셋16.5 5북두개양각다문",
+      "displayTime": "방금 전",
+      "sourceRank": 53,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "0a3632aa73d775e03ca1170a",
+      "nickname": "상재조녀9",
+      "content": "팜]백호석상 5.9 / 삼]천추변지국 14",
+      "displayTime": "방금 전",
+      "sourceRank": 54,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "6198a0c4081ac3291bf07217",
+      "nickname": "백진연",
+      "content": "고명월 108 ㅍㅍㅍㅍㅍ",
+      "displayTime": "방금 전",
+      "sourceRank": 55,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "2061340a71a36bba4461ff79",
+      "nickname": "산신령`",
+      "content": "천권변증장 14 ㅅㅅㅅㅅㅅ 귓주세요",
+      "displayTime": "방금 전",
+      "sourceRank": 56,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "b51b85e3a4605d1bb7ebb382",
+      "nickname": "LUTHER",
+      "content": "각지국부 팝니다@@@@@",
+      "displayTime": "방금 전",
+      "sourceRank": 57,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "db06d3498fcf85d55af1de10",
+      "nickname": "귀파개",
+      "content": "고도뿔 10억삼ㅅㅅㅅㅅ",
+      "displayTime": "방금 전",
+      "sourceRank": 58,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "f9d035074d17e6e1054e3be7",
+      "nickname": "덕무무",
+      "content": "토벌 버티기 0.6 모집합니다",
+      "displayTime": "방금 전",
+      "sourceRank": 59,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "c8bc7e2ca3d936fd0eb55d94",
+      "nickname": "해솔.",
+      "content": "제천버티기 0.6 1/4",
+      "displayTime": "방금 전",
+      "sourceRank": 60,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "dc63ec7ce336d661104c5704",
+      "nickname": "정승준",
+      "content": "5북두풀군다리반쌍 470팜ㅍㅍㅍ",
+      "displayTime": "방금 전",
+      "sourceRank": 61,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "59c7607697df879f8276166f",
+      "nickname": "귀파개",
+      "content": "고도뿔 10억삼ㅅㅅㅅ",
+      "displayTime": "방금 전",
+      "sourceRank": 62,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
+    {
+      "id": "20381eb3f47831346234c096",
+      "nickname": "강형규",
+      "content": "꾸러기셋 4억에 팝니다",
+      "displayTime": "방금 전",
+      "sourceRank": 63,
+      "firstSeenAt": "2026-12-18T15:34:16.363Z",
+      "lastSeenAt": "2026-12-18T15:34:16.363Z"
+    },
     {
       "id": "ed0ba45defcdfb4981a0451a",
       "nickname": "텔리포트",
@@ -14,15 +581,6 @@
       "displayTime": "방금 전",
       "sourceRank": 48,
       "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-17T15:39:50.189Z"
-    },
-    {
-      "id": "1c147d5f4da259be81b7dc08",
-      "nickname": "파마부캐1",
-      "content": "5북두증장 팜",
-      "displayTime": "방금 전",
-      "sourceRank": 1,
-      "firstSeenAt": "2026-12-17T15:39:50.189Z",
       "lastSeenAt": "2026-12-17T15:39:50.189Z"
     },
     {
@@ -546,2526 +1104,6 @@
       "sourceRank": 60,
       "firstSeenAt": "2026-12-17T15:39:50.189Z",
       "lastSeenAt": "2026-12-17T15:39:50.189Z"
-    },
-    {
-      "id": "381b43657d45e27ed0582566",
-      "nickname": "지농",
-      "content": "지국부 팔고 생비 사봅니다 ㅅㅅㅅ",
-      "displayTime": "6분 전",
-      "sourceRank": 1,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ade167ffca1f7fad7059df6e",
-      "nickname": "유자설탕",
-      "content": "삼] 크2각천비+@로 범천비삽니다 ㅅㅅㅅ",
-      "displayTime": "8분 전",
-      "sourceRank": 2,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "bad98731dbb0cdaabe3bde91",
-      "nickname": "천제",
-      "content": "만렙백웅 23 ㅍㅍ",
-      "displayTime": "16분 전",
-      "sourceRank": 3,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "0662e3fba330b988a9eeebaa",
-      "nickname": "페트리코",
-      "content": "두반 짝당 10 4개삽니다",
-      "displayTime": "26분 전",
-      "sourceRank": 7,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "466bc792a4e2e081bead26c8",
-      "nickname": "뿌컹크이모",
-      "content": "어주 750 삼",
-      "displayTime": "23분 전",
-      "sourceRank": 6,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "0777b7b74b1f6a2c9e0f84d1",
-      "nickname": "페트리코",
-      "content": "삼] 광태반쌍 54 , 두반짝 10",
-      "displayTime": "28분 전",
-      "sourceRank": 8,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "84ea34b3e2338b36d50024ce",
-      "nickname": "페트리코",
-      "content": "삼] 광태반쌍 52 , 두반짝 10",
-      "displayTime": "37분 전",
-      "sourceRank": 9,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b828a44c4024713e837caab7",
-      "nickname": "메이플벨리",
-      "content": "광태반쌍 ㅍㅍ",
-      "displayTime": "1시간 전",
-      "sourceRank": 15,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "a4ca3aeaf106200b4141700c",
-      "nickname": "지극천왕",
-      "content": "각천궁 삽니다",
-      "displayTime": "46분 전",
-      "sourceRank": 11,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "6ecdf0b9c902a4380e9d34e0",
-      "nickname": "뿌컹크이모",
-      "content": "삼 한빙검",
-      "displayTime": "47분 전",
-      "sourceRank": 12,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "8bff1fc9c28c483af48c8c4e",
-      "nickname": "오마이갓!",
-      "content": "250귀묘 사슴 악어 0.6삼",
-      "displayTime": "55분 전",
-      "sourceRank": 13,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "09613acca41f0d2f27096717",
-      "nickname": "시우연두",
-      "content": "5북두요광각증장팔고 캐시1:2.4삼",
-      "displayTime": "56분 전",
-      "sourceRank": 14,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b05fe38dc6be0d260c6f08da",
-      "nickname": "날고있어요",
-      "content": "ak님들 각부동재료몹 2마리로 늘려줘요...",
-      "displayTime": "1시간 전",
-      "sourceRank": 16,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "48f7572f408ff51d50bc4583",
-      "nickname": "뷹은핏뱡울",
-      "content": "커닝시티상단 린데아/나왕식 캐릭 몹열어라",
-      "displayTime": "1시간 전",
-      "sourceRank": 17,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "72562201bc6132600627fc6a",
-      "nickname": "천뢰제왕",
-      "content": "팜/ 야주타 호리병 수 100개",
-      "displayTime": "1시간 전",
-      "sourceRank": 18,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "489ca66de9ff461b205a1863",
-      "nickname": "군의",
-      "content": "삼]반고셋2.3 ㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "6시간 전",
-      "sourceRank": 167,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "1a11c0122aed8ccf1d53e468",
-      "nickname": "지농",
-      "content": "지국부19.5 팔고 생비12.5 사요 ㅅㅅ",
-      "displayTime": "1시간 전",
-      "sourceRank": 20,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "18e708f1f7e3051be462f2c0",
-      "nickname": "카누이",
-      "content": "고도송13.5ㅍㅍ/승20각천극으로 극+2교환",
-      "displayTime": "1시간 전",
-      "sourceRank": 21,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "17daf76f84113df7075d74c7",
-      "nickname": "유자설탕",
-      "content": "삼] 변두리농장 ㅅㅅㅅ 귓주세요",
-      "displayTime": "2시간 전",
-      "sourceRank": 22,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "dd7d3ded88e6b3570f13ab19",
-      "nickname": "돌격",
-      "content": "닉네임 팝니다: 돌격 훈련 시절 유적 빗",
-      "displayTime": "2시간 전",
-      "sourceRank": 23,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "cd4b0338b5542daa333f22a2",
-      "nickname": "배신자캬루",
-      "content": "탑기 31 팝니다",
-      "displayTime": "2시간 전",
-      "sourceRank": 24,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "c101527af64bb6c16f9858e6",
-      "nickname": "뿌컹크이모",
-      "content": "삼 수사신 삽니다",
-      "displayTime": "2시간 전",
-      "sourceRank": 25,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "1273f949d6a1d6011c400e3a",
-      "nickname": "맹속",
-      "content": "탐기30 ㅅㅅ",
-      "displayTime": "2시간 전",
-      "sourceRank": 26,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "85cfaef3e3887461b085bc6d",
-      "nickname": "당호엽찌",
-      "content": "고도뿔 ㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "2시간 전",
-      "sourceRank": 27,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "fd2ff23895b0cc2b7bbdf46a",
-      "nickname": "뿌컹크이모",
-      "content": "어주 750 ㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "2시간 전",
-      "sourceRank": 28,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "bf800bbf569045e144d334a5",
-      "nickname": "냥코이",
-      "content": "각천비 210억 삽니다",
-      "displayTime": "2시간 전",
-      "sourceRank": 29,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "7c5fa9f29a3e5d3da5bf387c",
-      "nickname": "뿌컹크이모",
-      "content": "팜 속3 혼겸 혼겸+20 팜",
-      "displayTime": "2시간 전",
-      "sourceRank": 30,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "eb3d7997572c10ebd05f0cac",
-      "nickname": "상당무식",
-      "content": "각증장갑 160 팝니다",
-      "displayTime": "3시간 전",
-      "sourceRank": 31,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "78d9d16d09020f31f47176b1",
-      "nickname": "악바르대제",
-      "content": "변두리농장 ㅅㅅ",
-      "displayTime": "3시간 전",
-      "sourceRank": 32,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "d9d0d75690a565766885297c",
-      "nickname": "콩지팟지",
-      "content": "백웅삽니다~",
-      "displayTime": "3시간 전",
-      "sourceRank": 33,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b92dbd3e3008a5093c58e08f",
-      "nickname": "뿌컹크이모",
-      "content": "어주 700 삽니다",
-      "displayTime": "3시간 전",
-      "sourceRank": 34,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "40f50ff17f7298dd84cfd6aa",
-      "nickname": "GS대성",
-      "content": "어주 구매완료했습니다",
-      "displayTime": "3시간 전",
-      "sourceRank": 35,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "94d569c58ea687cc3332152f",
-      "nickname": "콩지팟지",
-      "content": "삼) 어린백웅 / 고명월 귓주세요",
-      "displayTime": "3시간 전",
-      "sourceRank": 36,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "3a093a876623d75dd4552a92",
-      "nickname": "콩지팟지",
-      "content": "삼)",
-      "displayTime": "3시간 전",
-      "sourceRank": 37,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "8cfbd05342d48841d6c4a3dd",
-      "nickname": "뿌컹크이모",
-      "content": "어주 개당700에 800개 사요",
-      "displayTime": "3시간 전",
-      "sourceRank": 38,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "36fa7d0fe8186135ca976ee1",
-      "nickname": "YKH",
-      "content": "삼) 각천궁 삽니다~!",
-      "displayTime": "5시간 전",
-      "sourceRank": 87,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "0f003e59a1bf45a768cf83d8",
-      "nickname": "탄산캔디",
-      "content": "야식 치킨 1추천 드립니다 ㅎㅎ 냠냠",
-      "displayTime": "3시간 전",
-      "sourceRank": 40,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "03a03368ced159b87a318edf",
-      "nickname": "kkzz",
-      "content": "야식 매뉴 뭐가 낳은가요?",
-      "displayTime": "3시간 전",
-      "sourceRank": 41,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "9a4025c58e12bcb463b54082",
-      "nickname": "탄산캔디",
-      "content": "어주 영혼숲 상인이 팔텐데요?사셧나?",
-      "displayTime": "3시간 전",
-      "sourceRank": 42,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "737d4bb4d9bfaa4f75c94c16",
-      "nickname": "GS대성",
-      "content": "어주 700 ㅅㅅㅅㅅ 귓",
-      "displayTime": "7시간 전",
-      "sourceRank": 205,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "114cfc6b2330c5fc339d97d9",
-      "nickname": "정승준",
-      "content": "각성천왕반지제조서는 얼마나함?",
-      "displayTime": "3시간 전",
-      "sourceRank": 44,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "a6ebe276dafe06db9e2ed139",
-      "nickname": "한유재",
-      "content": "우리 직원님님님들 쉬셔야지",
-      "displayTime": "4시간 전",
-      "sourceRank": 45,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "dbe4d5f5abb3a90eb1f26fc1",
-      "nickname": "탄산캔디",
-      "content": "전 거린이 호선인형으로 놀고잇어요 화이팅",
-      "displayTime": "4시간 전",
-      "sourceRank": 46,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "d4f19f54d40d36325fed9963",
-      "nickname": "상일2",
-      "content": "좋은 분들이 거상을 왜함..",
-      "displayTime": "4시간 전",
-      "sourceRank": 47,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ccd34a94bd2885b8c87b6d15",
-      "nickname": "연푸름",
-      "content": "명왕극 42.5에 팝니다~",
-      "displayTime": "4시간 전",
-      "sourceRank": 48,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "e705cddd67ee8c0ccb0ac8d5",
-      "nickname": "뷹은핏뱡울",
-      "content": "뉴비한테 신수셋 훈지해줄 좋은분없나",
-      "displayTime": "4시간 전",
-      "sourceRank": 49,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "864ed6895426c9b2985d407e",
-      "nickname": "Canis",
-      "content": "포만감 말풍선 알람좀 띄워줘..원래뜨던거",
-      "displayTime": "4시간 전",
-      "sourceRank": 50,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "e9aee26e15a36d481b8b28af",
-      "nickname": "탄산캔디",
-      "content": "ㅋㅋㅋ운영자님 겜하시는분들 고생많아요",
-      "displayTime": "4시간 전",
-      "sourceRank": 51,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b712566a1b3a1b4373abc6bf",
-      "nickname": "노무딱",
-      "content": "걍 방치하죠. 난이미들어왔는데 알빠노",
-      "displayTime": "4시간 전",
-      "sourceRank": 52,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "0a6affdcfe83e00b334df927",
-      "nickname": "요즈",
-      "content": "나만 안팅기면 일주일 동안 안고쳐두댐ㄱㅊ",
-      "displayTime": "4시간 전",
-      "sourceRank": 53,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "56b14dc2a6f96c321d33823d",
-      "nickname": "낭만코끼리",
-      "content": "이거 놔 내 발로 나가",
-      "displayTime": "4시간 전",
-      "sourceRank": 54,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "c20b331ba57dceabe4266827",
-      "nickname": "한유재",
-      "content": "지금부터 <<<<< 이게어려움?",
-      "displayTime": "4시간 전",
-      "sourceRank": 55,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "d548d7923ef8db4b94fb349f",
-      "nickname": "악바르대제",
-      "content": "홈페이지만 하는거 같습니다.",
-      "displayTime": "4시간 전",
-      "sourceRank": 56,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b2bf5738188f25d680f7c903",
-      "nickname": "춘풍한월",
-      "content": "야근 추;",
-      "displayTime": "4시간 전",
-      "sourceRank": 57,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "6374a6d4a47bb0477766e2c0",
-      "nickname": "측근",
-      "content": "인게임 점검이 아니라 홈피만일수도",
-      "displayTime": "4시간 전",
-      "sourceRank": 58,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "f3b13469300bf414de3b195d",
-      "nickname": "설리화란",
-      "content": "홈페이지만이겠지?...",
-      "displayTime": "4시간 전",
-      "sourceRank": 59,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ec95c48049c739887035c038",
-      "nickname": "왕후*",
-      "content": "지금부터가 언젠데요 ?",
-      "displayTime": "4시간 전",
-      "sourceRank": 60,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "c38bc124a29d70336c948c9a",
-      "nickname": "낭만코끼리",
-      "content": "스트레스",
-      "displayTime": "4시간 전",
-      "sourceRank": 61,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "0710b8a415feacc855dbda48",
-      "nickname": "한유재",
-      "content": "불철주야 헛수고가 많으십니다",
-      "displayTime": "4시간 전",
-      "sourceRank": 62,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "1abdae6fd6bd3ec55465bef4",
-      "nickname": "탄산캔디",
-      "content": "긴급점검 할줄 알앗어;ㅠㅠ",
-      "displayTime": "4시간 전",
-      "sourceRank": 63,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "5581c71a959f81a48cff3a36",
-      "nickname": "김슬빈",
-      "content": "눈 침침한 어르신들 조철 조심해야겠네요.",
-      "displayTime": "4시간 전",
-      "sourceRank": 65,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "6aac2014efb0763ddee1efe1",
-      "nickname": "쁘쁘",
-      "content": "종리권 26 ㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "6시간 전",
-      "sourceRank": 138,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "751d8c40b6ac12cffb982d28",
-      "nickname": "노무딱",
-      "content": "애들아는 반말이고",
-      "displayTime": "4시간 전",
-      "sourceRank": 67,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "a7602db31be684d8c7e9a5a6",
-      "nickname": "막운",
-      "content": "안튕기게 꽉 붇들어매라",
-      "displayTime": "4시간 전",
-      "sourceRank": 68,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "e4aab48146d90fa4c02745e9",
-      "nickname": "탄산캔디",
-      "content": "홈피 반응속도가 느리내요",
-      "displayTime": "4시간 전",
-      "sourceRank": 69,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "7be9a6d5f06f35efbad02d77",
-      "nickname": "막운",
-      "content": "애들아 지금 거상 튕기면 접속안된단다..",
-      "displayTime": "4시간 전",
-      "sourceRank": 70,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "9cdc1784e3f02b17a36be608",
-      "nickname": "검날_",
-      "content": "군다리부 26 구매합니다.",
-      "displayTime": "4시간 전",
-      "sourceRank": 71,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "75ccb1da8ecdb1dd120f67ab",
-      "nickname": "미영란",
-      "content": "쓰렉패치에 분노한 어르신들이 홈피공격중",
-      "displayTime": "4시간 전",
-      "sourceRank": 73,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "7ed633d94d7e3943512b5c52",
-      "nickname": "김슬빈",
-      "content": "홈피로그인 고치면서 각종 버그좀 고쳐줘라",
-      "displayTime": "4시간 전",
-      "sourceRank": 74,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "8834a99824b79240bb60bf26",
-      "nickname": "한유재",
-      "content": "홈피로그인 안되는김에 포만감 롤백좀",
-      "displayTime": "4시간 전",
-      "sourceRank": 75,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "1819a858aa16e31f7db5c28a",
-      "nickname": "(금동이)",
-      "content": "거상 홈피 로그인 안되는것 같습니다..",
-      "displayTime": "4시간 전",
-      "sourceRank": 76,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "738af712ef09522857fceb87",
-      "nickname": "악바르대제",
-      "content": "바반쌍,천권변증장 ㅅㅅ",
-      "displayTime": "4시간 전",
-      "sourceRank": 77,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "354edabf11707ec4451d9b9d",
-      "nickname": "탄산캔디",
-      "content": "거상 홈페이지?로그인 잘되는데요?!",
-      "displayTime": "4시간 전",
-      "sourceRank": 78,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "e2f6b762390bbb458a8aa646",
-      "nickname": "겨롱",
-      "content": "홈페이지 로그인 되시나여?",
-      "displayTime": "4시간 전",
-      "sourceRank": 79,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "8166164f0e3a978af2b55137",
-      "nickname": "탄산캔디",
-      "content": "육의전 수집된영혼 45만",
-      "displayTime": "4시간 전",
-      "sourceRank": 80,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "d7bc18802fe9cae4bc5ca103",
-      "nickname": "검날_",
-      "content": "군다리명왕부 26 구매합니다.",
-      "displayTime": "4시간 전",
-      "sourceRank": 81,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "bffc556a5332d9ae2889090c",
-      "nickname": "검날_",
-      "content": "군다리부 구매합니다.",
-      "displayTime": "4시간 전",
-      "sourceRank": 82,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "c26e8a927d3f70eed98262e9",
-      "nickname": "양강혁",
-      "content": "불정옥 개당0.5에 6개 팝니다",
-      "displayTime": "4시간 전",
-      "sourceRank": 83,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "9ff4ddc37aa6c69692ea4954",
-      "nickname": "홈난다",
-      "content": "250사슴악어귀묘 0.6 삽니다",
-      "displayTime": "4시간 전",
-      "sourceRank": 84,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "edea2b8c14150b965a5754b5",
-      "nickname": "섭이-",
-      "content": "삼]신천비 팜]명왕장",
-      "displayTime": "5시간 전",
-      "sourceRank": 88,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "e24b7f524ade3eaaa8c84d4c",
-      "nickname": "뭉진",
-      "content": "지5 각천극 +13삽니다",
-      "displayTime": "4시간 전",
-      "sourceRank": 86,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b54290fc707b40cd17d0da56",
-      "nickname": "배신자캬루",
-      "content": "지5 각천비 각천비 + 15억 팝니다",
-      "displayTime": "5시간 전",
-      "sourceRank": 89,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "e389ef4b7af79aa1503287b2",
-      "nickname": "섭이-",
-      "content": "삼]신천비 귓주세요",
-      "displayTime": "5시간 전",
-      "sourceRank": 90,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "0314befef29fdde397360487",
-      "nickname": "타잔",
-      "content": "각천비 215에 삽니다 ㅅㅅㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "5시간 전",
-      "sourceRank": 91,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "0e25cae940f0a6cf87379fe3",
-      "nickname": "죠란",
-      "content": "각증장부 36 팝니다",
-      "displayTime": "5시간 전",
-      "sourceRank": 92,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "af5ba9c19c984312489cb460",
-      "nickname": "YKH",
-      "content": "삼)각천궁 삽니다~!",
-      "displayTime": "5시간 전",
-      "sourceRank": 93,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "9164a7a4c8573498c3380249",
-      "nickname": "타잔",
-      "content": "각천비 삽니다 ㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "5시간 전",
-      "sourceRank": 94,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "3667ed3d56aeacbda5a523dc",
-      "nickname": "지뢰",
-      "content": "팜] 명왕극 43",
-      "displayTime": "5시간 전",
-      "sourceRank": 96,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "090c175ec95224209b18a565",
-      "nickname": "각성명왕궁",
-      "content": "아이템도 평소보다 잘 안나옴",
-      "displayTime": "5시간 전",
-      "sourceRank": 97,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b30228b5cf52ba186daaaae8",
-      "nickname": "시풍",
-      "content": "승전국도 이상이있고,배고픔지수도 문제네",
-      "displayTime": "5시간 전",
-      "sourceRank": 98,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "9c546f5ced353cb337c73599",
-      "nickname": "타잔",
-      "content": "크리2 각천비 삽니다 ㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "5시간 전",
-      "sourceRank": 99,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "50f79bc1183e8d7dd7d0e319",
-      "nickname": "Seokkwon",
-      "content": "고명월,각천검 팝니다 귓주세요",
-      "displayTime": "5시간 전",
-      "sourceRank": 100,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "10664b268b76bb61e30bf6b3",
-      "nickname": "와이트핸드",
-      "content": "염주알 5개로 날편5개 깃솔5개 교환합니다",
-      "displayTime": "5시간 전",
-      "sourceRank": 101,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "f5c419159b442bb4798afa30",
-      "nickname": "타잔",
-      "content": "천라갑투 팝니다 ㅍㅍㅍㅍㅍㅍㅍ",
-      "displayTime": "5시간 전",
-      "sourceRank": 102,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "7c8822ac5e4fc595c38c2fe2",
-      "nickname": "YKH",
-      "content": "삼)각천궁 각증장부~~!!삽니다",
-      "displayTime": "5시간 전",
-      "sourceRank": 103,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "9dfa4070c2e5750fb29a3e0a",
-      "nickname": "따구.",
-      "content": "삼] 혼돈의돌 0.24 대량 삽니다~",
-      "displayTime": "5시간 전",
-      "sourceRank": 104,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "fc6400aab292211f6c4043f5",
-      "nickname": "부야돈",
-      "content": "종리권 삼담",
-      "displayTime": "5시간 전",
-      "sourceRank": 105,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "981c1178c698677e8bfdcf32",
-      "nickname": "타잔",
-      "content": "근원주머니 100개짜리 0.9에 팝니다 ㅍㅍㅍ",
-      "displayTime": "5시간 전",
-      "sourceRank": 106,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "1d22627239cfc1045e3a463d",
-      "nickname": "풋볼",
-      "content": "삼] 고명궁 삽니다.",
-      "displayTime": "5시간 전",
-      "sourceRank": 108,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "6be06cbd76e694a8a926b894",
-      "nickname": "춘풍한월",
-      "content": "현무부 삽니다",
-      "displayTime": "5시간 전",
-      "sourceRank": 109,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "c005c07056cf41674d26a2dc",
-      "nickname": "측근",
-      "content": "PC방말셋삽니다 ㅅㅅㅅ",
-      "displayTime": "5시간 전",
-      "sourceRank": 110,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "1a406fba40c46c71d21fd5dc",
-      "nickname": "군의",
-      "content": "삼] 반고셋 2.3 ㅅㅅㅅㅅㅅ",
-      "displayTime": "5시간 전",
-      "sourceRank": 111,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b5a939b0c91ab88e1d3556f5",
-      "nickname": "안겐",
-      "content": "증장투구 19 ㅅㅅ",
-      "displayTime": "5시간 전",
-      "sourceRank": 112,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "5d905b25f5bbc952bad52cda",
-      "nickname": "쏘대장",
-      "content": "삼]진각명왕장 / 남방11강 ㅅㅅ",
-      "displayTime": "5시간 전",
-      "sourceRank": 113,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "e20db534fc1ddffbcc2dd83d",
-      "nickname": "타잔",
-      "content": "각천비 210에 삽니다 ㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "5시간 전",
-      "sourceRank": 114,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "6d03fa892d79e502af9c3db7",
-      "nickname": "요즈",
-      "content": "소금존 오토친구들 다 어디갔어!!!!!!!!!!!",
-      "displayTime": "5시간 전",
-      "sourceRank": 115,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ea87cb68fcc91882aea1fb04",
-      "nickname": "타잔",
-      "content": "각천비 삽니다 경20으로 사봐요",
-      "displayTime": "5시간 전",
-      "sourceRank": 116,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "fa4c8225bd4f0994c50e79e0",
-      "nickname": "검은미리내",
-      "content": "일석전팩 8.5에 팝니다",
-      "displayTime": "5시간 전",
-      "sourceRank": 117,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "2c49bcf7cb4747fb6cf9dc9a",
-      "nickname": "따구.",
-      "content": "봉돌 3개만 쪼개주실 귀인분을 찾습니다..!",
-      "displayTime": "5시간 전",
-      "sourceRank": 118,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "fac18cc38acfaf4f6c1a6fee",
-      "nickname": "칸델",
-      "content": "각혼겸 155 명왕월58 각광목부33 팜",
-      "displayTime": "5시간 전",
-      "sourceRank": 119,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "fc84af58ede03b929434add8",
-      "nickname": "부야돈",
-      "content": "종리권 ㅅㅅㅅㅅ",
-      "displayTime": "5시간 전",
-      "sourceRank": 120,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "97a8f94e78c70bae55eed4b3",
-      "nickname": "뽕순이",
-      "content": "피방 말셋 4.5 팝니다",
-      "displayTime": "5시간 전",
-      "sourceRank": 121,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "d3280724b0e3469eaf6432c9",
-      "nickname": "토느",
-      "content": "팜]종리권 27",
-      "displayTime": "5시간 전",
-      "sourceRank": 122,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "47db3e0b9d12d7d1417f70d1",
-      "nickname": "죠란",
-      "content": "각증장부 36 종리권 27 팝니다",
-      "displayTime": "5시간 전",
-      "sourceRank": 123,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "81d75c836c5dcfb0e09f28c2",
-      "nickname": "극한의효율",
-      "content": "각성석 1개 1.6 삽니다",
-      "displayTime": "5시간 전",
-      "sourceRank": 124,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b97745b7be53c06f3ef8d1c0",
-      "nickname": "타잔",
-      "content": "속3각천궁 팔고 각천비 삽니다 ㅅㅅㅅㅅ",
-      "displayTime": "5시간 전",
-      "sourceRank": 125,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "0fea8055f09a9a2210eea648",
-      "nickname": "극한의효율",
-      "content": "각성석 1.6 3개삽니다",
-      "displayTime": "5시간 전",
-      "sourceRank": 126,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b892e37078a2d0ecad9ac366",
-      "nickname": "순두부찌괴",
-      "content": "만렙음양 9천 파시던분?",
-      "displayTime": "5시간 전",
-      "sourceRank": 127,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "87d3a14cc99bef11e23d664b",
-      "nickname": "윈츠",
-      "content": "삼] 주작부 11 ㅅㅅㅅㅅ",
-      "displayTime": "5시간 전",
-      "sourceRank": 128,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "300a82b710e04e5cc56017bb",
-      "nickname": "카누이",
-      "content": "고도송13.5ㅍㅍ /승20각천극으로 극+2교환",
-      "displayTime": "5시간 전",
-      "sourceRank": 129,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ca9244fcf0febe2104a4c489",
-      "nickname": "섭이-",
-      "content": "팜]명왕장170",
-      "displayTime": "5시간 전",
-      "sourceRank": 130,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "f51fc2dc649e34d6847c7324",
-      "nickname": "섭이-",
-      "content": "삼]신천비 111 ㅅㅅㅅ",
-      "displayTime": "5시간 전",
-      "sourceRank": 131,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "9f19f90c052da0c87d3aaa4b",
-      "nickname": "김건택",
-      "content": "증장뚝 삽니다",
-      "displayTime": "6시간 전",
-      "sourceRank": 132,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ee43d2d558bdc8a5cdbbac11",
-      "nickname": "시쟉",
-      "content": "군다리반지/ 야주타호리병0.4 900개 ㅍㅍ",
-      "displayTime": "6시간 전",
-      "sourceRank": 133,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "3b5e634729df2e1c4bb3132b",
-      "nickname": "cuz",
-      "content": "[둥지]상단던전/3종버프/신규상단원 모집",
-      "displayTime": "6시간 전",
-      "sourceRank": 134,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "042cd1c051757bfb6d703762",
-      "nickname": "배민커넥터",
-      "content": "캐시 1:2.5 팝니다 ㅍㅍㅍㅍㅍㅍㅍㅍㅍㅍㅍ",
-      "displayTime": "6시간 전",
-      "sourceRank": 135,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "13b88d38d7fbcdfbd070268b",
-      "nickname": "전립선킹",
-      "content": "캐시 1:2.4 삽니다",
-      "displayTime": "6시간 전",
-      "sourceRank": 136,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "7f4b76bcddfc84a0c7ceae18",
-      "nickname": "Mambaby",
-      "content": "팜) 혼돌 24 ㅍㅍㅍㅍ",
-      "displayTime": "6시간 전",
-      "sourceRank": 139,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "4b7fe0451350dc1cce915c00",
-      "nickname": "엔화",
-      "content": "삼)철괴리 삽니다 철괴리 ㅅㅅㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "6시간 전",
-      "sourceRank": 140,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "67bc0f59471789261c97a028",
-      "nickname": "히토바시라",
-      "content": "[블랙맘바]상단원 모집中,매너/직장인 환영",
-      "displayTime": "7시간 전",
-      "sourceRank": 202,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "528faf6a223bce417876449c",
-      "nickname": "유이서린",
-      "content": "팜] 상아 33",
-      "displayTime": "7시간 전",
-      "sourceRank": 206,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "db5da6ba9354236ff9c1db33",
-      "nickname": "인디애나",
-      "content": "힘근 개당 9 팜니다",
-      "displayTime": "6시간 전",
-      "sourceRank": 143,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "36f826d994260a63bf03ea12",
-      "nickname": "안겐",
-      "content": "증장뚝 18 ㅅㅅㅅ",
-      "displayTime": "6시간 전",
-      "sourceRank": 144,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "c624fed5f9d56081971ba698",
-      "nickname": "탱커",
-      "content": "[오로라] 상단원 구합니다 뉴비o",
-      "displayTime": "6시간 전",
-      "sourceRank": 145,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "fbc0dad93eb32ed51c5e6c5d",
-      "nickname": "마카오최",
-      "content": "토벌 스피드 251 이상 ㄱㄱ 4/5",
-      "displayTime": "6시간 전",
-      "sourceRank": 146,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "2180164c8db4732ff6b7d59c",
-      "nickname": "마카오최",
-      "content": "토벌 스피드 251 이상 파갑 ㄱㄱ 4/5",
-      "displayTime": "6시간 전",
-      "sourceRank": 147,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "20002d145b30b4bd07ea4bdc",
-      "nickname": "장주이",
-      "content": "각다문예복팝니다",
-      "displayTime": "6시간 전",
-      "sourceRank": 148,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "61937f56f1b1733658c166b5",
-      "nickname": "마카오최",
-      "content": "토벌 스피드 251 이상 파갑 ㄱㄱ",
-      "displayTime": "6시간 전",
-      "sourceRank": 149,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "bd6e335142a27ece4bc5db6b",
-      "nickname": "장뇌삼반잤",
-      "content": "변천라ㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "6시간 전",
-      "sourceRank": 150,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "f331c545416f1b498013df33",
-      "nickname": "윈츠",
-      "content": "삼] 주작부 10.8 ㅅㅅㅅㅅ",
-      "displayTime": "6시간 전",
-      "sourceRank": 151,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "8a73fd528095286eefd24d67",
-      "nickname": "비약조제사",
-      "content": "변두리갑장 5 삽니다 ㅅㅅ",
-      "displayTime": "6시간 전",
-      "sourceRank": 152,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "139a785467dd00c309417c85",
-      "nickname": "장뇌삼반잤",
-      "content": "변천라 ㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "6시간 전",
-      "sourceRank": 153,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "db9b1fe26f0409ae5063ee38",
-      "nickname": "히설",
-      "content": "변천라 0.3에 8셋 팝니다 귓주세요",
-      "displayTime": "6시간 전",
-      "sourceRank": 154,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "22ff51310325ed27eb1bef4f",
-      "nickname": "수지이유",
-      "content": "봉서 1장 삽니다 1.17",
-      "displayTime": "6시간 전",
-      "sourceRank": 155,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "20c9b80ca68b95e29832a67c",
-      "nickname": "연푸름",
-      "content": "명왕극 42.5 팝니다 귓주세요",
-      "displayTime": "7시간 전",
-      "sourceRank": 261,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "186269fa665b456a3806aea8",
-      "nickname": "춘풍한월",
-      "content": "현무부 11 삽니다",
-      "displayTime": "6시간 전",
-      "sourceRank": 157,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "20ca30a8fdb6c2c284ccdc73",
-      "nickname": "이춘갑",
-      "content": "[발해] 상단원 모집 초보/복귀자 환영!",
-      "displayTime": "6시간 전",
-      "sourceRank": 158,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "4bd1c0148012a85c99c6a734",
-      "nickname": "띠띠몬",
-      "content": "게임이 어렵고 힘드신 뉴비 복귀유저 모집",
-      "displayTime": "6시간 전",
-      "sourceRank": 159,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "1f9b712ba2370fd75f8321f3",
-      "nickname": "꿈의바다",
-      "content": "백호부로 주작부 구합니다",
-      "displayTime": "6시간 전",
-      "sourceRank": 160,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "1b1a1ca84ae824692ffde8d6",
-      "nickname": "료이치오",
-      "content": "팜]여의다라니부 ㅍㅍㅍㅍㅍ",
-      "displayTime": "6시간 전",
-      "sourceRank": 161,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "86554d814f406e3a3ac6fc7f",
-      "nickname": "히설",
-      "content": "주작문양독각1.5 주작의 0.8팔아요 귓",
-      "displayTime": "6시간 전",
-      "sourceRank": 162,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "d4689c8c70adfb93769c4899",
-      "nickname": "히설",
-      "content": "주작문양독각 1.5 주작의 0.",
-      "displayTime": "6시간 전",
-      "sourceRank": 163,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "7470e36c3520a8cbbafb4d23",
-      "nickname": "노이야르",
-      "content": "삼 장과로15",
-      "displayTime": "6시간 전",
-      "sourceRank": 164,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "fce744f6127fe3185c8c3964",
-      "nickname": "악바르대제",
-      "content": "고천극,변두리농장 삽니다",
-      "displayTime": "6시간 전",
-      "sourceRank": 165,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "f57628a7bb509c2c23185f64",
-      "nickname": "투수",
-      "content": "고급혼돈의가시 삽니다.",
-      "displayTime": "6시간 전",
-      "sourceRank": 166,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "4bf0af1dfb87cd241e22f469",
-      "nickname": "군의",
-      "content": "삼] 반고셋 ㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "6시간 전",
-      "sourceRank": 168,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "892d1473304d590827668241",
-      "nickname": "투수",
-      "content": "항삼부 26 ㅍㅍㅍㅍㅍ",
-      "displayTime": "6시간 전",
-      "sourceRank": 169,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "aae901d408e5b631c9f5f5ee",
-      "nickname": "--;;;",
-      "content": "200청룡 5.6에팝니다",
-      "displayTime": "6시간 전",
-      "sourceRank": 170,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "88748885b1852d7740573dd8",
-      "nickname": "존버청년",
-      "content": "거상갤러리 상단원 모집 사천왕 이상",
-      "displayTime": "6시간 전",
-      "sourceRank": 171,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "46d232bf8090521266fbf78e",
-      "nickname": "청성신교대",
-      "content": "삼] 철괴리 인형 16 삽니다 ㅅㅅ",
-      "displayTime": "6시간 전",
-      "sourceRank": 172,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "972d1a030a64ba58e6ce37f5",
-      "nickname": "찌괴",
-      "content": "만렙음양 사봅니다",
-      "displayTime": "6시간 전",
-      "sourceRank": 173,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "c750a2eb6cdf6e67209625f0",
-      "nickname": "아제라Ta",
-      "content": "각부동 완성 재료파신분들 감사합니다!",
-      "displayTime": "6시간 전",
-      "sourceRank": 174,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "6df8b23de6889e93105e83d9",
-      "nickname": "화려한미소",
-      "content": "부동부 105삽니다.귓주세요",
-      "displayTime": "6시간 전",
-      "sourceRank": 175,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "530f8fa1795289acc4c8e183",
-      "nickname": "우든하프",
-      "content": "35억으로 아마반쌍 10쌍 ㅅㅅㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "6시간 전",
-      "sourceRank": 176,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b03eeff49e30617d77ba3d5b",
-      "nickname": "연탄*",
-      "content": "[딸기유치원] 상단원모집 초보/복귀환영",
-      "displayTime": "6시간 전",
-      "sourceRank": 177,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "bd64b580b88dc8c617dffe99",
-      "nickname": "상큼한과일",
-      "content": "데바사원 칼리 44마리(공중) 도와주세요 ㅠ",
-      "displayTime": "6시간 전",
-      "sourceRank": 178,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "3f456828bf45316422d7bea4",
-      "nickname": "자메즈",
-      "content": "풀천라 7 급처 ㅍㅍㅍㅍㅍ막통 5분뒤나가여",
-      "displayTime": "6시간 전",
-      "sourceRank": 179,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "d3a47d1d8226efc2142674f5",
-      "nickname": "Rosse",
-      "content": "삼]혼돈의돌 2300만 삽니다 ㅅㅅㅅ",
-      "displayTime": "6시간 전",
-      "sourceRank": 180,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "cbb326a0e7433c160de79919",
-      "nickname": "길축",
-      "content": "각증부 36 몀왕궁 38.5 군다리부 26 팝니다",
-      "displayTime": "6시간 전",
-      "sourceRank": 181,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "aadbfb703e0b32095000b41b",
-      "nickname": "측근",
-      "content": "봉서,땅속 삽니다",
-      "displayTime": "6시간 전",
-      "sourceRank": 182,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "d7bb27befe2c372734ab0c2c",
-      "nickname": "아제라Ta",
-      "content": "[삼]어주 대/소량 [심연이 오고령.염주 6]",
-      "displayTime": "7시간 전",
-      "sourceRank": 197,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "58c36834705967c2c318b01b",
-      "nickname": "몸진솔",
-      "content": "삼]항삼반 ㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 220,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "20172df06a0b91d0a9778b9e",
-      "nickname": "극점",
-      "content": "삼]진각명왕장(+110). 대위덕부 24",
-      "displayTime": "6시간 전",
-      "sourceRank": 185,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "8c5e084fa4cca4b4c0c329bf",
-      "nickname": "자메즈",
-      "content": "풀천라 팝니다 귓주세요",
-      "displayTime": "6시간 전",
-      "sourceRank": 187,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "4608c257c2358cfb41199017",
-      "nickname": "마린_",
-      "content": "신규지국노조 고천검 구합니다",
-      "displayTime": "6시간 전",
-      "sourceRank": 188,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "127b3a3ada7fea50d658b173",
-      "nickname": "Good밤",
-      "content": "AK 10새들 어지간히 이벤트하기 싫었나?",
-      "displayTime": "6시간 전",
-      "sourceRank": 189,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ce129adf9e7c6f5351c3c6d6",
-      "nickname": "파마부캐",
-      "content": "5북두증장 ㅍㅍ",
-      "displayTime": "7시간 전",
-      "sourceRank": 284,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "f0bdbe90786bf775ec7a33c3",
-      "nickname": "포네",
-      "content": "각천비 구매합니다!! 귓주세요",
-      "displayTime": "6시간 전",
-      "sourceRank": 191,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "c7db62164770ae79ad10882b",
-      "nickname": "텔리포트",
-      "content": "주반쌍 9 팝니다 귓말주세요",
-      "displayTime": "6시간 전",
-      "sourceRank": 192,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "07c5618c8f60b6f42727fb07",
-      "nickname": "행귤탱귤",
-      "content": "신선단약 30일 1.3에 삽니다 ㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 193,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "830986a2a0fde615cc6bcb3d",
-      "nickname": "지극천왕",
-      "content": "각천궁 삽니다~",
-      "displayTime": "7시간 전",
-      "sourceRank": 194,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b1c4f3e4d01caf1cdf72d096",
-      "nickname": "챙챙",
-      "content": "고도송 13.5 구매합니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 195,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "2b65bd03974b0f2805b58533",
-      "nickname": "측근",
-      "content": "땅속성석 8300 구매합니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 196,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "5265eb9418d7a71d302eda2a",
-      "nickname": "황금전당포",
-      "content": "다문부/청혼봉/뇌격셋/천선변다문ㅍ",
-      "displayTime": "7시간 전",
-      "sourceRank": 198,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b7f2a0301eb13cf621657b21",
-      "nickname": "황금전당포",
-      "content": "북두변다문/각다문반짝/북방100셋ㅍ",
-      "displayTime": "7시간 전",
-      "sourceRank": 199,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "a5d1a76f8a29c2e554b07d8f",
-      "nickname": "황금전당포",
-      "content": "각천극/부동부/철괴리/천상100셋ㅍ",
-      "displayTime": "7시간 전",
-      "sourceRank": 200,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "5b5251b775aaf00b12a1dc64",
-      "nickname": "호룰루루릴",
-      "content": "[삼]진각명왕장 각성명왕장+@",
-      "displayTime": "7시간 전",
-      "sourceRank": 201,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "e3acdcbd5bcbd1e5e63d3558",
-      "nickname": "용잡이지즈",
-      "content": "각다문반 제조서 ㅍㅍㅍㅍㅍㅍㅍ",
-      "displayTime": "7시간 전",
-      "sourceRank": 203,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "2384486052d35e382a0a9adb",
-      "nickname": "극점",
-      "content": "삼]진각명왕장(+110)",
-      "displayTime": "7시간 전",
-      "sourceRank": 204,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "3d8662c22ac365b3ac4d1d7a",
-      "nickname": "지극천왕",
-      "content": "각천궁 군다리부 삽니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 207,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "cb94cb27c6d958ad96304823",
-      "nickname": "섭이-",
-      "content": "팜]명왕장 팝니다 170",
-      "displayTime": "7시간 전",
-      "sourceRank": 208,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "f7dbbad26c932fba18593f45",
-      "nickname": "토솜이",
-      "content": "팜)고태갑 2.2 육전",
-      "displayTime": "7시간 전",
-      "sourceRank": 209,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "aa22fcc35257ab7a4e3a5ca1",
-      "nickname": "리얼무",
-      "content": "환인천라갑투 팝니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 210,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "37e2092403b32e4ab8b8450b",
-      "nickname": "베인",
-      "content": "팜] 천권변증장15 삼] 증장투구 북두변증장",
-      "displayTime": "7시간 전",
-      "sourceRank": 211,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "5ac792c0679a7275fb85e8c2",
-      "nickname": "심심해만듬",
-      "content": "치반 7에 다삽니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 212,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "338e252dc648b4d071f0142b",
-      "nickname": "까비남",
-      "content": "[팜]만렙 어린수인",
-      "displayTime": "7시간 전",
-      "sourceRank": 213,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "e293490248bae2ce6b39c42f",
-      "nickname": "큰밤",
-      "content": "각명궁+100으로 진각명왕궁 ㅅㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 214,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "11e64af16b2ae07c8d6e6cfd",
-      "nickname": "챙챙",
-      "content": "고도송 13, 250꿀벌 15 구매합니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 215,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "bcb680d370efceacdbd1d7dc",
-      "nickname": "새만한나비",
-      "content": "치우천왕반지 8팝니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 216,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ed3070690df7a97b8fd26540",
-      "nickname": "맹맹밍이",
-      "content": "화사신셋 삽니다 ㅅㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 217,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "2cbdb3c90d6e2dcff7098216",
-      "nickname": "BENTLEY",
-      "content": "각다문관 7.5 팝니다~~~",
-      "displayTime": "7시간 전",
-      "sourceRank": 218,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ca831e74459e3cb76b6320b6",
-      "nickname": "영입",
-      "content": "각증장부 35 ㅍ",
-      "displayTime": "7시간 전",
-      "sourceRank": 219,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "41daf0c065ed6d81cf35555e",
-      "nickname": "야생동물",
-      "content": "팜)람채화16 고명월110 귓",
-      "displayTime": "7시간 전",
-      "sourceRank": 221,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ac64806078a58cd1b223a1c1",
-      "nickname": "월운",
-      "content": "팜)북두변증장 70 천선변아마 12에 팝니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 222,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "9237b1e98046f4118a56dbd4",
-      "nickname": "아제라Ta",
-      "content": "[삼]어주 대/소량 [심연이 오고령.염주 6)",
-      "displayTime": "7시간 전",
-      "sourceRank": 223,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "96eb9f2df0922244e518e640",
-      "nickname": "운100",
-      "content": "무신지국 사빈다",
-      "displayTime": "7시간 전",
-      "sourceRank": 224,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "d67e56cf5241e044f169cc2c",
-      "nickname": "월룬",
-      "content": "삼] 생비 12.5 삽니다 ㅅㅅㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 225,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "d4c5f59c147c7ee4b8053edd",
-      "nickname": "아제라Ta",
-      "content": "[삼]어주 대/소량 [심연이 깃든 6억]",
-      "displayTime": "7시간 전",
-      "sourceRank": 226,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "e33e0d55be9c52713079ad97",
-      "nickname": "윈츠",
-      "content": "팜] 캐시 1:2.4 ㅍㅍ / 주작부 10.8 ㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 227,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "67f3d645337e88ce4bc78c5d",
-      "nickname": "참자..",
-      "content": "토벌 버티기 지정몹팟 0.6 파원모집!(1/4)",
-      "displayTime": "7시간 전",
-      "sourceRank": 228,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "271d1235ce70ed0a371d3c15",
-      "nickname": "신의등불",
-      "content": "진각 명왕궁 각명궁 +100 삽니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 229,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "5c8d1e73d8e02c140ddf3f02",
-      "nickname": "정승준",
-      "content": "5북두풀군다리반쌍 480팜ㅍㅍㅍ",
-      "displayTime": "7시간 전",
-      "sourceRank": 230,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "0ce08c075c98ac66b0de7c09",
-      "nickname": "참자..",
-      "content": "토벌 버티기 지정몹 0.6 파원모집!(1/4)",
-      "displayTime": "7시간 전",
-      "sourceRank": 231,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "a0fee0df798bd061ae33cba7",
-      "nickname": "재고귀인",
-      "content": "풍백셋 10.5 1셋 팝니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 232,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "34f252ed30a296f1a227e998",
-      "nickname": "어린늑대",
-      "content": "각다문예복 ㅍㅍㅍ",
-      "displayTime": "7시간 전",
-      "sourceRank": 233,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "cb629f4a1a2a4c53613ad598",
-      "nickname": "극점",
-      "content": "삼]진각명왕장(+110) ㅅㅅㅅㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 234,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "a0347ad65c38461f6c0f683a",
-      "nickname": "ROSE율",
-      "content": "[삼] 각다문요 13 ㅅㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 235,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "24e0c835fa77f824e6e3afe9",
-      "nickname": "참자..",
-      "content": "토벌 버티기 지정몹 0.6 파원모집!",
-      "displayTime": "7시간 전",
-      "sourceRank": 236,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "e8426f7228933db06ad2d78b",
-      "nickname": "토솜이",
-      "content": "팜)육전 천기백수정0.7",
-      "displayTime": "7시간 전",
-      "sourceRank": 237,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "254c5c688ebea16c72c90b1b",
-      "nickname": "마루=",
-      "content": "삼]생명의비약,영웅의영혼석,각성석의조각",
-      "displayTime": "7시간 전",
-      "sourceRank": 238,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ae1949c3212d2685c07e1da9",
-      "nickname": "훨아",
-      "content": "철괴리인형 16에 1개 삽니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 239,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "a69a720786535128ff336976",
-      "nickname": "챙챙",
-      "content": "고명검 75 판매합니다~!",
-      "displayTime": "7시간 전",
-      "sourceRank": 240,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "0209f5e4280a30da7f1cc1e9",
-      "nickname": "상큼한과일",
-      "content": "팜) 봉힘파 개당100 42개있어요",
-      "displayTime": "7시간 전",
-      "sourceRank": 241,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ca4c69f9efd3d2f824b8f7b9",
-      "nickname": "김군k",
-      "content": "팜] 신천주",
-      "displayTime": "7시간 전",
-      "sourceRank": 242,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "d5b78df8227d8aef4431d161",
-      "nickname": "님얼굴",
-      "content": "각천비 ㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 243,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "9137e0c0a73212c2e90f693c",
-      "nickname": "토느",
-      "content": "팜[종리권 27",
-      "displayTime": "7시간 전",
-      "sourceRank": 244,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "f9c1188bd27ea889d041ff97",
-      "nickname": "큰밤",
-      "content": "각명궁+100으로 진각명왕궁 ㅅㅅㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 245,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "45b41fad0780bb4833153dd0",
-      "nickname": "닛시맨",
-      "content": "종리인형 사요...........ㅠㅠ",
-      "displayTime": "7시간 전",
-      "sourceRank": 246,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "2ee8072e2214d360d048d5d5",
-      "nickname": "별마루",
-      "content": "삼]북방100셋 팜]경20각천비 각천비+@",
-      "displayTime": "7시간 전",
-      "sourceRank": 247,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "d6d7282a1e7f9a5884c67c1e",
-      "nickname": "Duke1k",
-      "content": "pc방 말셋 4 팝니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 248,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ff1291c728bbcaa8e7170560",
-      "nickname": "해물지짐",
-      "content": "종리권 26 삽니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 249,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "52b5f65409d6bfa2d7b43b99",
-      "nickname": "스푼타",
-      "content": "수사신셋 56에 팔아요",
-      "displayTime": "7시간 전",
-      "sourceRank": 250,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "25377d9897fe467dc7993c3d",
-      "nickname": "너는내사랑",
-      "content": "[삼]아이라바타 상아",
-      "displayTime": "7시간 전",
-      "sourceRank": 251,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b6a12493e8d80a4dcd33712d",
-      "nickname": "용병당나귀",
-      "content": "각광목부 32 하나 구합니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 252,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "27021266c819a2bd0bf0a24c",
-      "nickname": "화흔",
-      "content": "검게 물든 짐조 깃털 0.1ㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 253,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "f6366e9bbd2e7993f354806d",
-      "nickname": "다시만난너",
-      "content": "치반 6.5에삽니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 254,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "eda9f16917ebd021a8d31186",
-      "nickname": "까칠해솔",
-      "content": "삼)청룡반지(2.8) 백호반지(2.8)",
-      "displayTime": "7시간 전",
-      "sourceRank": 255,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "7e8f066db2c9096681f73255",
-      "nickname": "장나마스떼",
-      "content": "철괴리 16 ㅍ / 2개",
-      "displayTime": "7시간 전",
-      "sourceRank": 256,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ba2b94b5d8b52264d91ede3d",
-      "nickname": "장군동",
-      "content": "고급 기린의 뿔 30ㅍㅍㅍㅍㅍㅍㅍㅍ",
-      "displayTime": "7시간 전",
-      "sourceRank": 257,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "5f59418f57855b60263a7cad",
-      "nickname": "까칠해솔",
-      "content": "삼)주작반지(4.4) 현무만지(5)",
-      "displayTime": "7시간 전",
-      "sourceRank": 258,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "aec826db2b11053716d7fa9a",
-      "nickname": "상큼한과일",
-      "content": "팜) 땅의속성석 8500",
-      "displayTime": "7시간 전",
-      "sourceRank": 259,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "191d06b2b16486107c7aac44",
-      "nickname": "극점",
-      "content": "신천비110삽니다ㅅㅅㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 260,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "8c3ba59ffc2dcaf7b76a9039",
-      "nickname": "아제라Ta",
-      "content": "[삼]어주 대/소량 [심연이 깃든 6억]깃털X",
-      "displayTime": "7시간 전",
-      "sourceRank": 262,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "c2b95e2c87d8256e1ca7ac98",
-      "nickname": "운100",
-      "content": "낙수팔찌만 팝니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 263,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ae80de1669927b012532635a",
-      "nickname": "님얼굴",
-      "content": "각천비 ㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 264,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "1b30ba854a43beed71b5f92e",
-      "nickname": "쭈벤",
-      "content": "어주 80개만 팔아주실분 ㅠㅠ개당 750!!",
-      "displayTime": "7시간 전",
-      "sourceRank": 265,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "40ccea88ae1ed4118a2e4732",
-      "nickname": "에오시안",
-      "content": "삼)동방 100셋 16.5 ㅅㅅㅅㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 266,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "57e7f4105255e8eaf52d6e3c",
-      "nickname": "청아한달빛",
-      "content": "별자리작손해보실거에요?근원주머니0.95팜",
-      "displayTime": "7시간 전",
-      "sourceRank": 267,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b335aa66245f9a520fa69b9d",
-      "nickname": "극세사",
-      "content": "팜]현자1셋49",
-      "displayTime": "7시간 전",
-      "sourceRank": 268,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "8bdf6c5d7a12f89f6a5eab88",
-      "nickname": "보양",
-      "content": "주작반지 4.4 팝니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 269,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "4528c4e15ed72b59aa171e1f",
-      "nickname": "임불링",
-      "content": "삼))항삼반 쌍 혹은 짝 구매합니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 270,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ff2123f0e70d7b841bfdb755",
-      "nickname": "용잡이지즈",
-      "content": "각혼겸 155 팝니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 271,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "f91023745e59a4ca536755e5",
-      "nickname": "유적",
-      "content": "닉네임 팝니다: 돌격 훈련 시절 유적 빗",
-      "displayTime": "7시간 전",
-      "sourceRank": 272,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "69277256c254e16a5086d3e0",
-      "nickname": "님얼굴",
-      "content": "각천비 ㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 273,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "e76e124b3f8a42e16d445de9",
-      "nickname": "뀨마",
-      "content": "팜] 종리권 팝니다 귓주세여",
-      "displayTime": "7시간 전",
-      "sourceRank": 274,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "8590eb3edc85657f4f29780f",
-      "nickname": "너는내사랑",
-      "content": "[삼]아이라바타 상아 32.7",
-      "displayTime": "7시간 전",
-      "sourceRank": 275,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "3c3bd4ed317ded94e4c926f6",
-      "nickname": "뿌리캐기",
-      "content": "팜]장과로의 인형 15ㅍㅍㅍㅍㅍㅍㅍㅍ",
-      "displayTime": "7시간 전",
-      "sourceRank": 276,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "5f686d6e2ffdd511449fbe7f",
-      "nickname": "야생동물",
-      "content": "팜) 람채화 16 고명월 110",
-      "displayTime": "7시간 전",
-      "sourceRank": 277,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "43056de95aea032ec303cc51",
-      "nickname": "상재벤트",
-      "content": "고명월,명왕궁,군다리부,증장부 팝니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 278,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "dd5f82f0ef09aa564d934650",
-      "nickname": "학상",
-      "content": "남방100셋 삽니다요",
-      "displayTime": "7시간 전",
-      "sourceRank": 279,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ebd0eea4135d3d59adcbb31a",
-      "nickname": "옥떨메",
-      "content": "ㅍ 광목부 18",
-      "displayTime": "7시간 전",
-      "sourceRank": 280,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "48cdca2132d5617f1505ff9b",
-      "nickname": "챙챙",
-      "content": "고명검 76억에 팝니다~",
-      "displayTime": "7시간 전",
-      "sourceRank": 281,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "79460fd7c8f3dff26ea5554d",
-      "nickname": "장군동",
-      "content": "고급 기린의 뿔 팝니다 ~~~~~",
-      "displayTime": "7시간 전",
-      "sourceRank": 282,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "923fa406fcd5d746b821b0f2",
-      "nickname": "쭈벤",
-      "content": "어주 90개만 팔아주실분 ㅠㅠ개당 750!!",
-      "displayTime": "7시간 전",
-      "sourceRank": 283,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "181d2edf8e0be5832075cc78",
-      "nickname": "스카논",
-      "content": "철괴리 람채화 삽니다 가격 귓주세요 !",
-      "displayTime": "7시간 전",
-      "sourceRank": 285,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b339794b4020fa442e12a897",
-      "nickname": "현대향촌",
-      "content": "경20각천극 ㅍ 각천극+@",
-      "displayTime": "7시간 전",
-      "sourceRank": 286,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "f3312ab26b7fccfecb630edd",
-      "nickname": "재고귀인",
-      "content": "풍백셋 1셋 팝니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 287,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "b1160edcd8a06e831da7bd3f",
-      "nickname": "런쳐",
-      "content": "삼]진각명왕장삽니다 명왕장+@",
-      "displayTime": "7시간 전",
-      "sourceRank": 288,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ee8d3ac535474ed828d4f4c9",
-      "nickname": "마린_",
-      "content": "방금 노조가입했습니다. 지국부 파시는분?",
-      "displayTime": "7시간 전",
-      "sourceRank": 289,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "1177436c49e2b9b43e0033b9",
-      "nickname": "님얼굴",
-      "content": "각천비 삽니다!!",
-      "displayTime": "7시간 전",
-      "sourceRank": 290,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "f318415ca426ebe658ef0d90",
-      "nickname": "춘풍한월",
-      "content": "신수석상 청룡 5.4 백호 5.6 삽니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 291,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "de186920e850cab771228cf5",
-      "nickname": "호숭",
-      "content": "ㅍ]속3각천극 풍사신",
-      "displayTime": "7시간 전",
-      "sourceRank": 292,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "a8b4526da15c7069cc1a67fa",
-      "nickname": "스카논",
-      "content": "철괴리인형 , 람채화 삽니가 가격 귓",
-      "displayTime": "7시간 전",
-      "sourceRank": 293,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "3e3de59d85d9f1900ab8ed3b",
-      "nickname": "오마이갓!",
-      "content": "250사슴 악어 귀묘 0.6삽니다",
-      "displayTime": "7시간 전",
-      "sourceRank": 294,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "64dfa6b60f6d21279beea9a2",
-      "nickname": "파란빛레몬",
-      "content": "ㅅ] 화사신조각 60 ㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 295,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "69c707abd91142342212e97d",
-      "nickname": "너는내인연",
-      "content": "[삼]아이라바타 상아 (가격 적어서 귓)",
-      "displayTime": "7시간 전",
-      "sourceRank": 296,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "31437ad13e48f3d3981f15d4",
-      "nickname": "용잡이지즈",
-      "content": "각다문관 7.5 ㅍㅍㅍㅍㅍㅍ",
-      "displayTime": "7시간 전",
-      "sourceRank": 297,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "2949a0ba259df19b514182f4",
-      "nickname": "ROSE율",
-      "content": "[삼] 각다문요 삽니다 ㅅㅅ",
-      "displayTime": "7시간 전",
-      "sourceRank": 298,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "ee83d9c4310ad7e76030f829",
-      "nickname": "스녁이",
-      "content": "낙수셋 10.5 ㅅㅅ / 족제비 3 ㅍㅍ 귓~~",
-      "displayTime": "7시간 전",
-      "sourceRank": 299,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
-    },
-    {
-      "id": "6e3c8e5c5f26e7ef6d215898",
-      "nickname": "쭈벤",
-      "content": "어주 110개만 팔아주실분 ㅠㅠ개당 750!!",
-      "displayTime": "7시간 전",
-      "sourceRank": 300,
-      "firstSeenAt": "2026-12-16T22:19:14.947Z",
-      "lastSeenAt": "2026-12-16T22:19:14.947Z"
     }
   ]
 }
